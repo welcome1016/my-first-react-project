@@ -1,7 +1,5 @@
 
-
-
-function MovieCard(movie) {
+function MovieCard({movie}) {
 
   function onFavouriteClick(){
   
@@ -10,8 +8,10 @@ function MovieCard(movie) {
   
       return <div className="movie-card">
           <div className="movie-poster">
+
                   <img src= {movie.url} alt={movie.title}/>
                   <div className="movie-overlay">
+                        <img src= {movie.url} alt={movie.title}/>
                       <button className="favourite-btn" onClick={onFavouriteClick}>
                           ❤
                           
@@ -21,10 +21,10 @@ function MovieCard(movie) {
       </div>
       <div className="movie-info">
           <h3>{movie.title}</h3>
-          <a>{movie.release_date}</a>
+          <p>{movie.release_date}</p>
       </div>
   </div>
   
   
 }
-export default MovieCard
+export default MovieCard;
